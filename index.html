@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Refund Calculator</title>
+</head>
+<body>
+
+<h2>Refund Calculator</h2>
+
+<input type="number" id="price" placeholder="Price"><br><br>
+<input type="number" id="remaining" placeholder="Remaining days"><br><br>
+<input type="number" id="total" placeholder="Total days"><br><br>
+
+<button onclick="calc()">Calculate Refund</button>
+
+<p id="answer"></p>
+
+<script>
+function calc() {
+  let price = document.getElementById("price").value;
+  let remaining = document.getElementById("remaining").value;
+  let total = document.getElementById("total").value;
+
+  let refund = (price * remaining / total) * 0.70;
+
+  document.getElementById("answer").innerText = "Refund: ₱" + refund.toFixed(2);
+}
+</script>
+
+</body>
+</html>
